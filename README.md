@@ -1,4 +1,4 @@
-# Hi, I'm P3rsian8 👋
+# Hi, I'm Parsa 👋
 
 💻 Web developer, building things for Persian & English users.
 
